@@ -1,0 +1,120 @@
+test:
+  name: kyc-score
+  workers: { number: 4 }
+  rounds:
+  - label: init-N5
+    txNumber: 4
+    rateControl: { type: fixed-rate, opts: { tps: 1 } }
+    workload: { module: workload.js, arguments: { op: init, n: 5 } }
+  - label: init-N10
+    txNumber: 4
+    rateControl: { type: fixed-rate, opts: { tps: 1 } }
+    workload: { module: workload.js, arguments: { op: init, n: 10 } }
+  - label: init-N20
+    txNumber: 4
+    rateControl: { type: fixed-rate, opts: { tps: 1 } }
+    workload: { module: workload.js, arguments: { op: init, n: 20 } }
+  - label: init-N50
+    txNumber: 4
+    rateControl: { type: fixed-rate, opts: { tps: 1 } }
+    workload: { module: workload.js, arguments: { op: init, n: 50 } }
+  - label: record-N5-25tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 25 } }
+    workload: { module: workload.js, arguments: { op: record, n: 5 } }
+  - label: select-N5-25tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 25 } }
+    workload: { module: workload.js, arguments: { op: select, n: 5 } }
+  - label: update-N5-25tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 25 } }
+    workload: { module: workload.js, arguments: { op: update, n: 5 } }
+  - label: append-N5-25tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 25 } }
+    workload: { module: workload.js, arguments: { op: append, n: 5 } }
+  - label: record-N5-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: record, n: 5 } }
+  - label: select-N5-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: select, n: 5 } }
+  - label: update-N5-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: update, n: 5 } }
+  - label: append-N5-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: append, n: 5 } }
+  - label: record-N5-100tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 100 } }
+    workload: { module: workload.js, arguments: { op: record, n: 5 } }
+  - label: select-N5-100tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 100 } }
+    workload: { module: workload.js, arguments: { op: select, n: 5 } }
+  - label: update-N5-100tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 100 } }
+    workload: { module: workload.js, arguments: { op: update, n: 5 } }
+  - label: append-N5-100tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 100 } }
+    workload: { module: workload.js, arguments: { op: append, n: 5 } }
+  - label: record-N5-200tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 200 } }
+    workload: { module: workload.js, arguments: { op: record, n: 5 } }
+  - label: select-N5-200tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 200 } }
+    workload: { module: workload.js, arguments: { op: select, n: 5 } }
+  - label: update-N5-200tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 200 } }
+    workload: { module: workload.js, arguments: { op: update, n: 5 } }
+  - label: append-N5-200tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 200 } }
+    workload: { module: workload.js, arguments: { op: append, n: 5 } }
+  - label: select-N10-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: select, n: 10 } }
+  - label: update-N10-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: update, n: 10 } }
+  - label: append-N10-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: append, n: 10 } }
+  - label: select-N20-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: select, n: 20 } }
+  - label: update-N20-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: update, n: 20 } }
+  - label: append-N20-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: append, n: 20 } }
+  - label: select-N50-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: select, n: 50 } }
+  - label: update-N50-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: update, n: 50 } }
+  - label: append-N50-50tps
+    txDuration: 60
+    rateControl: { type: fixed-rate, opts: { tps: 50 } }
+    workload: { module: workload.js, arguments: { op: append, n: 50 } }
