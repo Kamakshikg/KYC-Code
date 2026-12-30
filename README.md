@@ -2,7 +2,7 @@
 
 Code for the manuscript of the same topic. All simulation data are synthetic.
 
-Results are kept separately: [data repository link]. To redraw figures or summaries without rerunning,
+Results are kept separately: https://github.com/Kamakshikg/KYC-Data.git. To redraw figures or summaries without rerunning,
 copy the data folders `r1`, `r2` and `fabric` into this folder first.
 
 | Folder | Contents |
